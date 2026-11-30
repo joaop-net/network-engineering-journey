@@ -78,3 +78,4 @@ As anotações pessoais completas ficam num vault privado; aqui fica o registro 
 | 2026-11-24 | 70 | **How CCNA v2.0 tests you** — exam-topic verbs map to formats (describe, diagnose, interpret, validate, configure/troubleshoot lablets); plan updated with timed keyboard speed-runs, command-output diagnosis drills and AI-output review |
 | 2026-11-25 | 71 | Planning: networking fundamentals + structured cabling courses (due Dec 4) folded into the CCNA plan; one fixed daily block |
 | 2026-11-27 | 73 | **Network topology** — physical vs logical, star (single point of failure), bus (collisions), mesh and spine-leaf; reading `ip route`/`ip neigh`/`ping` output on a home network; bottleneck as the narrowest stretch of the path; Nokia NRS I 2027 refresh (IS-IS, SR, EVPN) checked |
+| 2026-11-30 | 74 | Career admin: one-page networking résumé; LinkedIn updated with *CCNA: Introduction to Networks* and *Introduction to Cybersecurity* (Cisco Networking Academy) |
