@@ -15,7 +15,7 @@
 
 I've been serving in the Brazilian Army for 8 years. I enlisted in 2018, took part in the Federal Intervention in Rio de Janeiro, and graduated from the Sergeants' School of Arms (ESA) in 2022. Today I'm a career Third Sergeant working in vehicle maintenance — and I'm building my move into network infrastructure through the Army's technical training and daily, documented study.
 
-In parallel, I'm completing a Computer Networks degree at Estácio University. I did technical internships in Linux and Networking at the Centro de Telemática de Área (5º CTA, Brazilian Army), and I'm currently enrolled in Network Fundamentals, Data Cabling, and IT Logistics courses at the Centro de Telemática de Área (1º CTA). In 2025 I earned my first certification (Oracle OCI Foundations).
+In parallel, I'm completing a Computer Networks degree at Estácio University. I did technical internships in Linux and Networking at the Centro de Telemática de Área (5º CTA, Brazilian Army), and in December 2026 I completed the Network Fundamentals (35 h) and Network & Data Cabling (30 h) courses at the Centro de Telemática de Área (1º CTA). In 2025 I earned my first certification (Oracle OCI Foundations).
 
 My focus is **network infrastructure**: how networks are addressed, switched, routed, secured, and kept running. Switches, routers, cabling, addressing plans, connectivity troubleshooting — the physical and logical layers that everything else sits on. This is the career I'm building, not a step toward something else: you can't operate or secure infrastructure you don't understand. I'm currently preparing for the **CCNA 200-301 v2.0** (exam window Apr–May 2027): baseline diagnostic done on Nov 7, 2026, and a week-by-week plan in place — fundamentals first, then switching, routing and services.
 
@@ -86,8 +86,8 @@ OSPF · IPv6 · BGP basics · network automation with Python
 | Introduction to Cybersecurity — Cisco Networking Academy (via EsCom, Brazilian Army) | ✅ Mar 2026 |
 | Computer Networks — Centro de Telemática de Área, 5º CTA (Brazilian Army) | ✅ Apr 2026 |
 | Linux — Centro de Telemática de Área, 5º CTA (Brazilian Army) | ✅ Apr 2026 |
-| Network Fundamentals (Teltec partnership) — Centro de Telemática de Área, 1º CTA (Brazilian Army) | 🎯 In progress 2026 |
-| Network & Data Cabling — Centro de Telemática de Área, 1º CTA (Brazilian Army) | 🎯 In progress 2026 |
+| Network Fundamentals (Teltec partnership, 35 h) — Centro de Telemática de Área, 1º CTA (Brazilian Army) | ✅ Dec 2026 |
+| Network & Data Cabling (30 h) — Centro de Telemática de Área, 1º CTA (Brazilian Army) | ✅ Dec 2026 |
 | IT Logistics for Supported Units — Centro de Telemática de Área, 1º CTA (Brazilian Army) | 🎯 In progress 2026 |
 | CCNA 1: Introduction to Networks — Cisco Networking Academy (via EsCom, Brazilian Army) | 🎯 In progress 2026 |
 | CCNA 2: Switching, Routing & Wireless Essentials — Cisco Networking Academy (via EsCom) | ⏳ Next |
