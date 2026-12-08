@@ -92,7 +92,8 @@ OSPF · IPv6 · BGP basics · network automation with Python
 | CCNA 1: Introduction to Networks — Cisco Networking Academy (via EsCom, Brazilian Army) | 🎯 In progress 2026 |
 | CCNA 2: Switching, Routing & Wireless Essentials — Cisco Networking Academy (via EsCom) | ⏳ Next |
 | CCNA 3: Enterprise Networking, Security & Automation — Cisco Networking Academy (via EsCom) | ⏳ Planned |
-| CCNA 200-301 (v2.0) — Cisco Certified Network Associate | 🎯 Main target — exam window Apr–May 2027 (v2.0 blueprint) |
+| JNCIA-Junos — Juniper Networks Certified Associate (Open Learning, HPE Networking Training) | 🎯 Enrolled Dec 2026 — exam Mar 2027 |
+| CCNA 200-301 (v2.0) — Cisco Certified Network Associate | 🎯 Main target — exam window Sep–Oct 2027 (v2.0 blueprint) |
 
 ---
 
@@ -100,7 +101,7 @@ OSPF · IPv6 · BGP basics · network automation with Python
 
 - Build real depth in **network infrastructure** — addressing, switching, routing, connectivity, security
 - Complete the full Cisco academy track (**CCNA 1 → 2 → 3**) via the Army Communications School (EsCom)
-- 2027 certification path (draft): **JNCIA-Junos → CCNA v2.0**, covering both Juniper and Cisco
+- 2027 certification path: **JNCIA-Junos (Mar) → CCNA v2.0 (Sep–Oct)**, covering both Juniper and Cisco
 - Turn every phase into something hands-on: topologies, diagrams, and documented configurations
 - Get sharper at **network troubleshooting** — reading the symptom before touching the config
 - Practice **explaining technical work in English**, since documentation and communication are half the job
