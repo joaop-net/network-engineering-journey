@@ -79,3 +79,7 @@ As anotações pessoais completas ficam num vault privado; aqui fica o registro 
 | 2026-11-25 | 71 | Planning: networking fundamentals + structured cabling courses (due Dec 4) folded into the CCNA plan; one fixed daily block |
 | 2026-11-27 | 73 | **Network topology** — physical vs logical, star (single point of failure), bus (collisions), mesh and spine-leaf; reading `ip route`/`ip neigh`/`ping` output on a home network; bottleneck as the narrowest stretch of the path; Nokia NRS I 2027 refresh (IS-IS, SR, EVPN) checked |
 | 2026-11-30 | 74 | Career admin: one-page networking résumé; LinkedIn updated with *CCNA: Introduction to Networks* and *Introduction to Cybersecurity* (Cisco Networking Academy) |
+| 2026-12-02 | 75 | **Hierarchical network design** — access, distribution, core; two-tier vs three-tier; redundant pairs; campus vs spine-leaf · /28 drill · project idea: read-only `show interfaces` agent |
+| 2026-12-03 | 76 | **Two Brazilian Army networking courses completed** — Network Fundamentals (35 h) and Network & Data Cabling (30 h); misses turned into 13 flashcards |
+| 2026-12-05 | 77 | Light days: hierarchical model review + study system rebuilt (10-min audio reviews, guided learning, minimum daily step) |
+| 2026-12-07 | 78 | **Plan locked: JNCIA-Junos first** (exam Mar 2027), then CCNA via NetAcad · enrolled in JNCIA-Junos, vLabs Lab User approved after debugging the blank sign-up page (HTTP 400) · Junos CLI prep · Git incident: stale phone copy deleted 193 files, restored with `merge -s ours` |
